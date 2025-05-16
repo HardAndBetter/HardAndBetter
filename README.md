@@ -20,7 +20,6 @@
   <img src="https://www.rockandrollarmy.com/magazine/wp-content/uploads/2024/10/manic_street_preachers-critical_thinking_cover_artwork-1280x720.png" width="800" height="400"/>
 </p>
 <h4 align="center">So much for calculations, So much for standing tall, So much for implications, So much for the decline and fall.</h4>
-<p align="center">💕<a href="https://discord.gg/programacion" target="_blank">PyE</a></p>
 <h1></h1>
 
 <h3 align="center">My Lenguages</h3>
