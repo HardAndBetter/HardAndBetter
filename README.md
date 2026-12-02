@@ -1,17 +1,4 @@
-<h1></h1>
-<h1 align="center">Hi! My Name Is Hardy</h1>
-<h3 align="center">Front-End Developer</h3>
-<p align="center">I Love Graphic Design (Photoshop, Blender, Vegas Pro)</p>
-<p align="center">IUsedToLoveSundays</p>
 
- <div align="center" style="margin-top: 50px;">
-        <a href="https://open.spotify.com/playlist/2IkzPQMnuKQsqKHeCmtBYn?si=53cb40a24fb34722" target="_blank" rel="noopener noreferrer">
-            <img src="https://raw.githubusercontent.com/HardAndBetter/HardAndBetter/refs/heads/main/Banner1.png" 
-                 alt="Spotify Playlist Banner" style="max-width: 100%; height: auto;">
-        </a>
-    </div>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hardandbetter&label=Profile%20views&color=0e75b6&style=flat" alt="hardandbetter" />
 
 <p align="center">
   <img src="https://www.rockandrollarmy.com/magazine/wp-content/uploads/2024/10/manic_street_preachers-critical_thinking_cover_artwork-1280x720.png" width="800" height="400"/>
